@@ -47,6 +47,3 @@ Esta wiki está dedicada a la documentación y gestión del proyecto **SoulsAdve
 
 14. **[Bibliografía y recursos](https://github.com/sergiofdce/SoulsAdventure/wiki/15-Bibliograf%C3%ADa-y-recursos)**  
    Enlaces y documentación que han servidor para la creación del proyecto
-
-14. **[Mecánicas Combate](https://github.com/sergiofdce/SoulsAdventure/wiki/16-Extra-%E2%80%90-Mec%C3%A1nicas-Combate)**  
-   Definición de las mecánicas del combate
