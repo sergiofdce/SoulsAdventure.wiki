@@ -2,7 +2,6 @@
 
 Esta wiki está dedicada a la documentación y gestión del proyecto **SoulsAdventure**, un videojuego de rol de acción en 2D. En ella encontrarás información detallada sobre las funcionalidades, arquitectura, procesos de desarrollo y recursos utilizados durante la creación del juego.
 
----
 
 ## Índice
 
