@@ -13,3 +13,5 @@ La aplicación sigue una arquitectura cliente-servidor clásica:
 - La **base de datos MongoDB** se aloja en MongoDB Atlas.
 
 ### Diagrama de arquitectura
+
+![diagrama](https://github.com/user-attachments/assets/f40403cc-f618-407d-9521-bed45ead4814)
