@@ -44,3 +44,6 @@ Esta wiki está dedicada a la documentación y gestión del proyecto **SoulsAdve
 
 13. **[Conclusiones y Mejoras Futuras](https://github.com/sergiofdce/SoulsAdventure/wiki/14-Conclusiones-y-mejoras-futuras)**  
    Reflexión sobre el desarrollo del juego y posibles mejoras a implementar en el futuro.
+
+14. **[15 Bibliografía y recursos](https://github.com/sergiofdce/SoulsAdventure/wiki/15-Bibliograf%C3%ADa-y-recursos)**  
+   Enlaces y documentación que han servidor para la creación del proyecto
